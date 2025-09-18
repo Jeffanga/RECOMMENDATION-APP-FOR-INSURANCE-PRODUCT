@@ -11,7 +11,6 @@ st.title("Insurance Product Recommendation App")
 st.markdown("""
 Welcome to the Insurance Product Recommendation App.  
 Please select your job and region to get personalized insurance product recommendations.  
-You can also fill out the feedback form embedded below.
 """)
 
 # User input
