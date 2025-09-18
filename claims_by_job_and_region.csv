@@ -1,0 +1,36 @@
+Job,Region,Average_Claim_Amount,Claim_Frequency
+Vendor,Lagos,31524.82,14
+Vendor,Abuja,94389.23,18
+Vendor,Port Harcourt,10656.56,20
+Vendor,Ibadan,57659.9,18
+Vendor,Kano,60866.61,17
+Tailor,Lagos,80801.66,5
+Tailor,Abuja,87884.53,2
+Tailor,Port Harcourt,81364.86,7
+Tailor,Ibadan,66519.68,19
+Tailor,Kano,34713.58,14
+Electrician,Lagos,75013.48,2
+Electrician,Abuja,69042.62,16
+Electrician,Port Harcourt,95887.0,1
+Electrician,Ibadan,56817.91,12
+Electrician,Kano,77462.99,6
+Hairdresser,Lagos,81491.11,11
+Hairdresser,Abuja,79842.94,15
+Hairdresser,Port Harcourt,43068.74,13
+Hairdresser,Ibadan,47311.25,5
+Hairdresser,Kano,14976.2,14
+Mechanic,Lagos,38720.36,19
+Mechanic,Abuja,55101.07,16
+Mechanic,Port Harcourt,67176.37,15
+Mechanic,Ibadan,22735.15,4
+Mechanic,Kano,23762.49,13
+POS Agent,Lagos,97461.15,12
+POS Agent,Abuja,63342.67,1
+POS Agent,Port Harcourt,43571.17,4
+POS Agent,Ibadan,55030.95,18
+POS Agent,Kano,43009.33,17
+Driver,Lagos,98157.45,2
+Driver,Abuja,91001.11,18
+Driver,Port Harcourt,91745.21,14
+Driver,Ibadan,34566.61,20
+Driver,Kano,94185.38,14
